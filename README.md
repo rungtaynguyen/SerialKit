@@ -112,7 +112,3 @@ If your USB-UART adapter does not appear in the port list, install the vendor VC
 
 Released under the [MIT License](LICENSE).
 # SerialKit
-# SerialKit
-# SerialKit
-# SerialKit
-# SerialKit
